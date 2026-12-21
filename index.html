@@ -328,7 +328,7 @@ async function loadDealerWorkbook(){
   if(!response.ok) throw new Error('Workbook request failed ('+response.status+')');
   const workbook=XLSX.read(await response.arrayBuffer(),{type:'array'});
   const sheet=workbook.Sheets[workbook.SheetNames[0]];
-  const conditionColumns={vahan:'F',pp:'O',psl:'AI',nac:'AI',mega:'BH',gvsc:'CD',tdd:'CK',elevate:'CW',evitara:'DI'};
+  const conditionColumns={vahan:'G',pp:'P',nac:'AJ',mega:'BI',gvsc:'CE',tdd:'CL',elevate:'CX',evitara:'DJ'};
   CONDITIONS={};
   for(const [key,col] of Object.entries(conditionColumns)){
    const items=[];
